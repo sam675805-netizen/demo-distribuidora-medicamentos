@@ -1,0 +1,24 @@
+PRUEBAS DISTRIBUIDORA DEMO 2026-10-04
+
+PASS stock inicial liberado
+PASS caducos/cuarentena/frío/controlados no vendibles
+PASS cotización 10*80
+PASS cantidades negativas/fracción inválidas
+PASS cliente vencido bloqueado
+PASS controlados bloqueados
+PASS sobreventa sin mutar stock
+PASS crédito insuficiente
+PASS PCPS reserva repartida 100+20
+PASS surtido y saldo crédito
+PASS no doble surtido
+PASS acuse/entrega
+PASS devolución cuarentena sin reintegrar
+PASS retiro rastrea cliente/remisión
+PASS excursión bloquea y temperatura normal no libera
+PASS abono válido y exceso bloqueado
+
+8/8 UI checks passed. Desktop 1360px; mobile visual 390px.
+
+Visual: inicio escritorio/móvil, lotes móvil, 11 pestañas escritorio, remisión entregada y retiro generado.
+Sheets: lecturas batched y revisión visual de export; fórmulas sin errores. Manual: 3 páginas visualmente inspeccionadas.
+No equivale a validación de producción/sanitaria.
